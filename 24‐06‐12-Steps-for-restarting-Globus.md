@@ -1,4 +1,4 @@
-- Check status: **`sudo globus-connect-server self-diagnostics`**
+- Check status: **`sudo globus-connect-server self-diagnostic`**
 - Check if endpoint appears: **`sudo globus-connect-server endpoint show`**
 - Check if endpoint can be reached publicly: **`dig +short dfcafa.5898.data.globus.org`**
 - Restart all services: `sudo systemctl restart gcs_manager gcs_manager_assistant httpd globus-gridftp-server`
